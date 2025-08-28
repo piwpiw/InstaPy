@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Nanobanana Business Models</title>
+    <meta name="description" content="Config-driven, extensible Nanobanana business model explorer with consistent imagery and professional UI.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+  </head>
+  <body>
+    <header class="nb-header">
+      <div class="nb-container nb-header-inner">
+        <a class="nb-brand" href="./">nanobanana</a>
+        <nav class="nb-nav">
+          <a href="./" data-link>Models</a>
+          <a href="#about" data-link>About</a>
+          <button id="theme-toggle" aria-label="Toggle theme">🌓</button>
+        </nav>
+      </div>
+    </header>
+    <main class="nb-main nb-container" id="app-root">
+      <!-- Content gets injected here by main.js using registry.js and ui.js -->
+    </main>
+    <footer class="nb-footer">
+      <div class="nb-container nb-footer-inner">
+        <span>© <span id="year"></span> nanobanana. All rights reserved.</span>
+        <a href="#" class="nb-small-link">Privacy</a>
+      </div>
+    </footer>
+
+    <script src="/assets/js/config.js"></script>
+    <script src="/assets/js/registry.js"></script>
+    <script src="/assets/js/ui.js"></script>
+    <script src="/assets/js/router.js"></script>
+    <script src="/assets/js/main.js"></script>
+  </body>
+  </html>
